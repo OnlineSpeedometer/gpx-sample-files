@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="Online Speedometer">
+  <trk><name>Synthetic slower segment</name><trkseg>
+    <trkpt lat="0.000" lon="0.000"><time>2024-01-01T00:00:00.000Z</time></trkpt>
+    <trkpt lat="0.000" lon="0.001"><time>2024-01-01T00:00:30.000Z</time></trkpt>
+    <trkpt lat="0.000" lon="0.002"><time>2024-01-01T00:02:00.000Z</time></trkpt>
+    <trkpt lat="0.000" lon="0.003"><time>2024-01-01T00:02:30.000Z</time></trkpt>
+    <trkpt lat="0.000" lon="0.004"><time>2024-01-01T00:03:00.000Z</time></trkpt>
+  </trkseg></trk>
+</gpx>
